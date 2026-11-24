@@ -1,0 +1,6 @@
+export interface NavItem {
+  href: string;
+  title: string;
+}
+
+export const nav: NavItem[] = [{ href: "/learn", title: "Qo'llanma" }];
