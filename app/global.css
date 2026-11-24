@@ -24,6 +24,12 @@
     --accent: #3b5a9a;
     --btn: #030712;
     --btn-fg: #ffffff;
+
+    --nextra-navbar-height: 60px;
+    --nextra-content-width: 90rem;
+    --nextra-primary-hue: 220deg;
+    --nextra-primary-saturation: 45%;
+    --nextra-bg: 255, 255, 255;
 }
 
 .dark {
@@ -38,6 +44,10 @@
     --accent: #8db8e8;
     --btn: #f3f4f6;
     --btn-fg: #030712;
+
+    --nextra-primary-hue: 212deg;
+    --nextra-primary-saturation: 65%;
+    --nextra-bg: 3, 7, 18;
 }
 
 html, body {

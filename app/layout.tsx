@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { IBM_Plex_Mono, Inter } from "next/font/google";
+import { getPageMap } from "nextra/page-map";
+import { Layout, Navbar } from "nextra-theme-docs";
+import "nextra-theme-docs/style.css";
 import "./global.css";
 
 const inter = Inter({
@@ -15,15 +18,41 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Xinux",
+  title: {
+    template: "%s | Xinux",
+    default: "Xinux",
+  },
   description:
     "NixOS va Xinux haqida yozilgan yordamchi ma'lumot va qo'llanmalar.",
 };
 
-export default function RootLayout({ children }: { children: ReactNode }) {
+export default async function RootLayout({
+  children,
+}: {
+  children: ReactNode;
+}) {
+  const pageMap = await getPageMap();
   return (
-    <html lang="uz" className={`${inter.variable} ${plexMono.variable}`}>
-      <body>{children}</body>
+    <html
+      lang="uz"
+      className={`${inter.variable} ${plexMono.variable}`}
+      suppressHydrationWarning
+    >
+      <body>
+        <Layout
+          pageMap={pageMap}
+          navbar={<Navbar logo={<strong>Xinux</strong>} />}
+          footer={null}
+          sidebar={{ defaultMenuCollapseLevel: 1, toggleButton: true }}
+          toc={{ title: "Ushbu sahifada", backToTop: "Yuqoriga qaytish" }}
+          feedback={{ content: null }}
+          editLink={false}
+          copyPageButton={false}
+          themeSwitch={{ dark: "Qora", light: "Oq", system: "Tizim" }}
+        >
+          {children}
+        </Layout>
+      </body>
     </html>
   );
 }
