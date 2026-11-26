@@ -66,3 +66,63 @@ body {
   background: #699ad7;
   color: #fff;
 }
+
+@layer components {
+  .wrap {
+    position: relative;
+    max-width: 1200px;
+    margin-inline: auto;
+    border-inline: 1px solid var(--line);
+  }
+
+  .wrap::before,
+  .wrap::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: -1px;
+    width: 40px;
+  }
+
+  .wrap::before {
+    right: 100%;
+    border-left: 1px solid var(--line);
+  }
+
+  .wrap::after {
+    left: 100%;
+    border-right: 1px solid var(--line);
+  }
+
+  @media (max-width: 1300px) {
+    .wrap::before,
+    .wrap::after {
+      display: none;
+    }
+  }
+
+  .wrap::before,
+  .wrap::after,
+  .hatch {
+    background-image: repeating-linear-gradient(
+      315deg,
+      var(--hatch) 0,
+      var(--hatch) 1px,
+      transparent 0,
+      transparent 50%
+    );
+    background-size: 10px 10px;
+  }
+
+  .prose-text a {
+    color: var(--accent);
+    font-weight: 500;
+  }
+  .prose-text a:hover {
+    text-decoration: underline;
+  }
+  .prose-text strong {
+    color: var(--fg);
+    font-weight: 600;
+  }
+}
