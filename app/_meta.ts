@@ -13,6 +13,10 @@ const meta: MetaRecord = {
     title: "Foydali havolalar",
     type: "page",
   },
+  apps: {
+    title: "Ilovalar",
+    type: "page",
+  },
 };
 
 export default meta;

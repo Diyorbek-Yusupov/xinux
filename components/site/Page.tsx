@@ -55,6 +55,22 @@ export function Prose({ children }: { children: ReactNode }) {
   );
 }
 
+export function Cells({
+  children,
+  className = "",
+}: {
+  children: ReactNode;
+  className?: string;
+}) {
+  return (
+    <Row
+      innerClassName={`grid grid-cols-1 gap-px bg-(--line) *:bg-(--bg) ${className}`}
+    >
+      {children}
+    </Row>
+  );
+}
+
 export interface LinkCardItem {
   title: string;
   href: string;
@@ -68,9 +84,7 @@ export function LinkCards({
   className = "md:grid-cols-3",
 }: LinkCardsProps) {
   return (
-    <Row
-      innerClassName={`grid grid-cols-1 gap-px bg-(--line) *:bg-(--bg) ${className}`}
-    >
+    <Cells className={className}>
       {items.map((item) => (
         <Link
           key={item.href}
@@ -81,6 +95,6 @@ export function LinkCards({
           <ArrowRightIcon className="size-4.5 shrink-0 text-(--subtle) transition-transform group-hover:translate-x-1 group-hover:text-(--fg)" />
         </Link>
       ))}
-    </Row>
+    </Cells>
   );
 }
