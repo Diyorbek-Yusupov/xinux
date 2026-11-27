@@ -9,6 +9,10 @@ const meta: MetaRecord = {
     title: "Qo'llanma",
     type: "page",
   },
+  links: {
+    title: "Foydali havolalar",
+    type: "page",
+  },
 };
 
 export default meta;

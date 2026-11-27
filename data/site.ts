@@ -3,4 +3,7 @@ export interface NavItem {
   title: string;
 }
 
-export const nav: NavItem[] = [{ href: "/learn", title: "Qo'llanma" }];
+export const nav: NavItem[] = [
+  { href: "/learn", title: "Qo'llanma" },
+  { href: "/links", title: "Foydali havolalar" },
+];
