@@ -2,11 +2,10 @@ import type { MetaRecord } from "nextra";
 
 const meta: MetaRecord = {
   "*": {
-    theme: { timestamp: false },
+    theme: { timestamp: false, breadcrumb: false },
   },
   index: {
-    title: "Asosiy",
-    type: "page",
+    display: "hidden",
   },
   learn: {
     title: "Qo'llanma",
@@ -22,6 +21,10 @@ const meta: MetaRecord = {
   },
   releases: {
     title: "Relizlar",
+    type: "page",
+  },
+  l10n: {
+    title: "Mahalliylashtirish",
     type: "page",
   },
 };

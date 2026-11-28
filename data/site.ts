@@ -8,4 +8,5 @@ export const nav: NavItem[] = [
   { href: "/links", title: "Foydali havolalar" },
   { href: "/apps", title: "Ilovalar" },
   { href: "/releases", title: "Relizlar" },
+  { href: "/l10n", title: "Mahalliylashtirish" },
 ];

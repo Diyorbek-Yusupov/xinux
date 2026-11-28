@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Search } from "nextra/components";
-import { setMenu, useMenu } from "nextra-theme-docs";
+import { setMenu, useMenu, useConfig } from "nextra-theme-docs";
 import { nav } from "@/data/site";
 import Logo from "@/components/site/Logo";
 import ThemeToggle from "@/components/site/ThemeToggle";
@@ -12,6 +12,8 @@ import { CloseIcon, MenuIcon } from "@/components/site/icons";
 function Navbar() {
   const pathname = usePathname();
   const menuOpen = useMenu();
+  const { normalizePagesResult } = useConfig();
+  const navItems = normalizePagesResult.topLevelNavbarItems;
   return (
     <header className="sticky top-0 z-30 h-(--nextra-navbar-height) border-b border-(--line) bg-(--bg)/85 backdrop-blur-md backdrop-saturate-[1.8]">
       <div className="mx-auto flex h-full max-w-360 items-center gap-2 px-6">
@@ -32,14 +34,14 @@ function Navbar() {
         </div>
 
         <nav className="ml-4 hidden items-center lg:flex">
-          {nav.map((item) => {
+          {navItems.map((item) => {
             const active =
-              pathname === item.href || pathname.startsWith(item.href + "/");
+              pathname === item.route || pathname.startsWith(item.route + "/");
 
             return (
               <Link
-                key={item.href}
-                href={item.href}
+                key={item.route}
+                href={item.route}
                 className={`rounded-lg px-2.5 py-1.5 text-sm hover:text-(--fg) ${active ? "text-(--fg)" : "text-(--muted)"} `}
               >
                 {item.title}
