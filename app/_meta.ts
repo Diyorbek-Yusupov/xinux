@@ -1,6 +1,9 @@
 import type { MetaRecord } from "nextra";
 
 const meta: MetaRecord = {
+  "*": {
+    theme: { timestamp: false },
+  },
   index: {
     title: "Asosiy",
     type: "page",
@@ -15,6 +18,10 @@ const meta: MetaRecord = {
   },
   apps: {
     title: "Ilovalar",
+    type: "page",
+  },
+  releases: {
+    title: "Relizlar",
     type: "page",
   },
 };

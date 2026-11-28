@@ -33,7 +33,8 @@ function Navbar() {
 
         <nav className="ml-4 hidden items-center lg:flex">
           {nav.map((item) => {
-            const active = pathname === item.href;
+            const active =
+              pathname === item.href || pathname.startsWith(item.href + "/");
 
             return (
               <Link

@@ -98,3 +98,13 @@ export function LinkCards({
     </Cells>
   );
 }
+
+export function SectionTitle({ children }: { children: ReactNode }) {
+  return (
+    <Row innerClassName="px-6 pb-6 pt-12 sm:px-10">
+      <h2 className="text-[32px] font-medium leading-[1.05] tracking-[-0.035em]">
+        {children}
+      </h2>
+    </Row>
+  );
+}
