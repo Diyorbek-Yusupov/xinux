@@ -4,7 +4,6 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Search } from "nextra/components";
 import { setMenu, useMenu, useConfig } from "nextra-theme-docs";
-import { nav } from "@/data/site";
 import Logo from "@/components/site/Logo";
 import ThemeToggle from "@/components/site/ThemeToggle";
 import { CloseIcon, MenuIcon } from "@/components/site/icons";

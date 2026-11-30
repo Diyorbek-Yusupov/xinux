@@ -44,23 +44,23 @@ Rasmiy [Home Manager qoʻllanmasiga](https://nix-community.github.io/home-manage
   home.packages = with pkgs; [
     # ushbu keltirilganlar men kunlik davomida ishlatadiganlarim
     # o'zingiznikini qo'shish yoki keltirilganlardan olib tashashdan tortinmang
-    
+
     neofetch
     nnn # terminal fayl menejer
-    
+
     # arxivlar
     zip
     xz
     unzip
     p7zip
-    
+
     # utilitalar
     ripgrep # regex tuzilma yordamida kataloglar ichidan rekursiv qidiruv
     jq # json ustida ishlovchi yengil va qulay instrument
     yq-go # yaml ustida ishlovchi
     eza # `ls` o'rniga zamonaviy o'rnini bosuvchi
     fzf # buyruq satrli fuzzy qidiruv utilitasi
-    
+
     # tarmoq utilitalari
     mtr # tarmoq diagnostika utilitasi
     iperf3
@@ -70,7 +70,7 @@ Rasmiy [Home Manager qoʻllanmasiga](https://nix-community.github.io/home-manage
     socat # openbsd-netcat o'rnini bosuvchi
     nmap # tarmoq qidiruvchi va xavfsizlik auditi uchun utilita
     ipcalc # IPv4/v6 lar uchun kalkulyator
-    
+
     # hokazo
     cowsay
     file
@@ -81,26 +81,26 @@ Rasmiy [Home Manager qoʻllanmasiga](https://nix-community.github.io/home-manage
     gawk
     zstd
     gnupg
-    
+
     # nix ga tegishli
-    # 
+    #
     # `nom` buyrug'ini beradi va `nix` day ishlaydi
     # tafsilotli log chiqishini ta’minlaydi
     nix-output-monitor
-    
+
     # mahsuldorlik
     hugo # statik sayt yaratish vositasi
     glow # terminalda markdown ko‘ruvchisi
-    
+
     btop # htop/nmon o'rnini bosuvchi
     iotop # io (chiqim/kirim) ko'rsatib turuvchi
     iftop # tarmoq ko'rsatib turuvchi
-    
+
     # tizim chaqiruvchi monitoring
     strace # tizimga bo'lgan chaqiruvlar monitoringi
     ltrace # kutubxonalardan bo'lgan chaqiruvlar monitoringi
     lsof # ochilgan fayllar ro'yxatlovchi
-    
+
     # tizim utilitalari
     sysstat
     lm_sensors # `sensors` buyrug'i uchun
@@ -150,7 +150,7 @@ Rasmiy [Home Manager qoʻllanmasiga](https://nix-community.github.io/home-manage
     bashrcExtra = ''
       export PATH="$PATH:$HOME/bin:$HOME/.local/bin:$HOME/go/bin"
     '';
-    
+
     # qiqartma nomlar qo'shing, xoh qo'shing, xoh olib tashlang
     shellAliases = {
       k = "kubectl";
@@ -163,9 +163,9 @@ Rasmiy [Home Manager qoʻllanmasiga](https://nix-community.github.io/home-manage
   # to'g'ri kelishini belgilaydi. Bu ko'proq home manager ning
   # eski versiya bilan chiqishmaydigan yangi versiyasi chiqganda
   # buzilib qolishlar oldini oladi.
-  # 
+  #
   # Shu qiymat o'zgartirmayam home manager yangilasa bo'ladi. Ba'tafsil
-  # har bir relizda bo'lgan o'zgarishlar home managerning relizlar 
+  # har bir relizda bo'lgan o'zgarishlar home managerning relizlar
   # eslatmasida ko'zdan kechirib chiqing.
   home.stateVersion = "24.11";
 
@@ -206,17 +206,17 @@ Kerakli sozlashlardan soʻng, `/etc/nixos/flake.nix` quyidagi koʻrinishda boʻl
         system = "x86_64-linux";
         modules = [
           ./configuration.nix
-          
+
           # home manager ni nixos moduli qilib yuklang
           # shunda home manager sozlamalari avtomatik tarzda qo'shilib ketadi `nixos-rebuild` ishga tushurilganda
           home-manager.nixosModules.home-manager
           {
             home-manager.useGlobalPkgs = true;
             home-manager.useUserPackages = true;
-            
+
             # ESLATMA ryan ni o'zingizni foydalanuvchi otingizga almashtiring
             home-manager.users.ryan = import ./home.nix;
-            
+
             # Qo'shimchasiga home-manager.extraSpecialArgs ni home.nix ga argument oshirish uchun ishlatsangiz bo'ladi
           }
         ];
@@ -238,7 +238,6 @@ home.nix faylida foydalanilishi mumkin bo‘lgan variantlarni aniqlash uchun quy
   - [Home Manager Option Search](https://mipmip.github.io/home-manager-option-search/): yaxshiroq interfeysga ega bo‘lgan izlash vositasi.
 - [home-manager](https://github.com/nix-community/home-manager): Ba’zi variantlar rasmiy hujjatda ko‘rsatilmagan yoki tushunarsiz bo‘lishi mumkin, to‘g‘ridan-to‘g‘ri kodni o‘qing.
 
-
 ## Home Manager va NixOS farqlari
 
 Ko‘plab dasturiy paketlar yoki konfiguratsiyalarni NixOS modullari (`configuration.nix`) orqali ham, Home Manager (`home.nix`) orqali ham sozlash mumkin. Savol tug‘iladi: **ulardan qaysi birini tanlash kerak?**
@@ -248,6 +247,7 @@ Keling, oldin farq qiladigan joylariga nazar tashlaymiz: NixOS Modullari bilan o
 Home Manager bilan o'rnatilgan konfiguratsiya va dastur esa ma'lum bir foydalanuvchiga tegishli bo'ladi. O'sha dastur ma'lum bir foydalanuvchi muhitidagina ishlaydi xolos, foydalanuchi akkauntini o'zgartirganingizdan keyin esa u dasturdan foydalana olmaysiz.
 
 Ushbu xususiyatlarga asoslangan holda, umumiy xulosa shuki:
+
 - NixOS modullari: barcha foydalanuvchilar tomonidan talab qilinadigan va tizimning asosi bo'lgan dastur va konfiguratsiyalarnigina o'rnating.
   - Masalan, ma'lum bir dasturni root foydalanuvchiga aylanganingizda ham ishlayverishini istasangiz, yoki bitta konfiguratsiyani tizim-aro qo'llashni xohlasangiz, uni siz NixOS Modullari bilan o'rnatishingiz kerak.
 - Home Manager: buni esa boshqa har qanday konfiguratsiya va dasturlar uchun ishlating.
