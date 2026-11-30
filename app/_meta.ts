@@ -31,6 +31,10 @@ const meta: MetaRecord = {
     title: "Yuklash",
     type: "page",
   },
+  utils: {
+    title: "Foydali dasturlar",
+    type: "page",
+  },
 };
 
 export default meta;

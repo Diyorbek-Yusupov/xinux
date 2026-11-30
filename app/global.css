@@ -30,6 +30,12 @@
   --nextra-primary-hue: 220deg;
   --nextra-primary-saturation: 45%;
   --nextra-bg: 255, 255, 255;
+
+  --tok-keyword: #2f4a86;
+  --tok-string: #8a5a00;
+  --tok-number: #1f7a4d;
+  --tok-comment: #6b7280;
+  --tok-punct: #4b5563;
 }
 
 .dark {
@@ -48,6 +54,12 @@
   --nextra-primary-hue: 212deg;
   --nextra-primary-saturation: 65%;
   --nextra-bg: 3, 7, 18;
+
+  --tok-keyword: #8db8e8;
+  --tok-string: #e9c98b;
+  --tok-number: #9bddb5;
+  --tok-comment: #7d8696;
+  --tok-punct: #a1a9b8;
 }
 
 html,
