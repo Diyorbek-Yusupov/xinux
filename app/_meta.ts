@@ -27,6 +27,10 @@ const meta: MetaRecord = {
     title: "Mahalliylashtirish",
     type: "page",
   },
+  download: {
+    title: "Yuklash",
+    type: "page",
+  },
 };
 
 export default meta;
