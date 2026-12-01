@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { IBM_Plex_Mono, Inter } from "next/font/google";
 import { getPageMap } from "nextra/page-map";
 import { Layout } from "nextra-theme-docs";
-import Navbar from "@/components/site/Navbar";
+import Navbar from "@/components/Navbar";
 import "nextra-theme-docs/style.css";
 import "./global.css";
 

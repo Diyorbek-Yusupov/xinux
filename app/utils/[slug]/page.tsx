@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Anchor } from "nextra/components";
 import X2Nix from "@/components/X2Nix";
-import { PageTitle, Prose, Row } from "@/components/site/Page";
+import { PageTitle, Prose, Row } from "@/components/Page";
 import { utils } from "@/data/utils";
 
 type Params = Promise<{ slug: string }>;

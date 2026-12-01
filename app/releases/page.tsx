@@ -1,32 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRightIcon } from "nextra/icons";
-import { Cells, HatchRow, PageTitle } from "@/components/site/Page";
+import { Cells, HatchRow, PageTitle } from "@/components/Page";
 import { releases } from "@/data/releases";
+import ReleaseCard from "@/components/ReleaseCard";
 
 export const metadata: Metadata = {
   title: "Relizlar",
   description:
     "Xinux operatsion tizimining barcha relizlari va o'zgarishlar jurnali",
 };
-
-function Banner({
-  codename,
-  large = false,
-}: {
-  codename: string;
-  large?: boolean;
-}) {
-  return (
-    <div className="hatch flex h-full min-h-55 items-center justify-center rounded-lg shadow-[inset_0_0_0_1px_var(--line)]">
-      <span
-        className={`leading-none font-medium tracking-tighter ${large ? "text-6xl sm:text-7xl" : "text-5xl"}`}
-      >
-        {codename}
-      </span>
-    </div>
-  );
-}
 
 export default function ReleasesPage() {
   const [featured, ...rest] = [...releases].sort(
@@ -41,7 +24,7 @@ export default function ReleasesPage() {
 
       <Cells className="group md:grid-cols-2">
         <Link href={featured.href} className="block p-2">
-          <Banner codename={featured.codename} large />
+          <ReleaseCard codename={featured.codename} large />
         </Link>
         <Link
           href={featured.href}
@@ -67,7 +50,7 @@ export default function ReleasesPage() {
             href={r.href}
             className="group flex flex-col gap-4 p-2 pb-6"
           >
-            <Banner codename={r.codename} />
+            <ReleaseCard codename={r.codename} />
             <div className="flex justify-between gap-4 px-4 sm:px-8">
               <span className="text-2xl font-medium tracking-tight">
                 Xinux {r.version}

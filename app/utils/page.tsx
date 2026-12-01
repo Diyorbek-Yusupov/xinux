@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { HatchRow, LinkCards, PageTitle, Prose } from "@/components/site/Page";
+import { HatchRow, LinkCards, PageTitle, Prose } from "@/components/Page";
 import { utils } from "@/data/utils";
 
 export const metadata: Metadata = {

@@ -1,6 +1,6 @@
 import { useTheme } from "nextra-theme-docs";
 import { useEffect, useState } from "react";
-import { MoonIcon, SunIcon } from "@/components/site/icons";
+import { MoonIcon, SunIcon } from "@/components/icons";
 
 function ThemeToggle() {
   const { resolvedTheme, setTheme } = useTheme();

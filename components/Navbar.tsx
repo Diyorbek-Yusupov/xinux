@@ -4,9 +4,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Search } from "nextra/components";
 import { setMenu, useMenu, useConfig } from "nextra-theme-docs";
-import Logo from "@/components/site/Logo";
-import ThemeToggle from "@/components/site/ThemeToggle";
-import { CloseIcon, MenuIcon } from "@/components/site/icons";
+import Logo from "@/components/Logo";
+import ThemeToggle from "@/components/ThemeToggle";
+import { CloseIcon, MenuIcon } from "@/components/icons";
 
 function Navbar() {
   const pathname = usePathname();
@@ -17,7 +17,7 @@ function Navbar() {
     <header className="sticky top-0 z-30 h-(--nextra-navbar-height) border-b border-(--line) bg-(--bg)/85 backdrop-blur-md backdrop-saturate-[1.8]">
       <div className="mx-auto flex h-full max-w-360 items-center gap-2 px-6">
         <Link
-          href="/"
+          href="/public"
           className="mr-auto flex items-center gap-2.5 text-(--fg)"
         >
           <Logo width={36} />

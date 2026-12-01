@@ -3,8 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowRightIcon } from "nextra/icons";
 import type { App } from "@/data/apps";
-import Logo from "@/components/site/Logo";
-import { VerifiedIcon } from "@/components/site/icons";
+import Logo from "@/components/Logo";
+import { VerifiedIcon } from "@/components/icons";
 
 export default function AppCard({
   name,

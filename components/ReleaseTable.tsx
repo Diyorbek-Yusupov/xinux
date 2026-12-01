@@ -41,7 +41,7 @@ export default function ReleaseTable({
               <td className={`${td} font-medium sm:pl-10`}>{rs.version}</td>
               <td className={td}>
                 <span
-                  className={`rounded-full bg-(--chip) px-2 py-0.5 font-mono text-[12.5px] shadow-[inset_0_0_0_1px_var(--line)] ${
+                  className={`rounded-full border border-(--line) bg-(--chip) px-2 py-0.5 font-mono text-[12.5px] ${
                     rs.type === "stable" ? "text-(--fg)" : "text-(--muted)"
                   }`}
                 >

@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { Cells, HatchRow, PageTitle } from "@/components/site/Page";
+import { Cells, HatchRow, PageTitle } from "@/components/Page";
 import { apps } from "@/data/apps";
 import AppCard from "@/components/AppCard";
 

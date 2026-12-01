@@ -6,7 +6,7 @@ import {
   PageTitle,
   Prose,
   Row,
-} from "@/components/site/Page";
+} from "@/components/Page";
 import cover from "@/public/learn/images/cover-projects.jpg";
 
 export const metadata: Metadata = {

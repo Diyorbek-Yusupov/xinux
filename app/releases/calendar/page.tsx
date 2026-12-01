@@ -6,7 +6,7 @@ import {
   Prose,
   Row,
   SectionTitle,
-} from "@/components/site/Page";
+} from "@/components/Page";
 import { schedules } from "@/data/releases";
 
 export const metadata: Metadata = {

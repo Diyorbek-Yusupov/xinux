@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import type { MDXComponents } from "mdx/types";
 import { Anchor } from "nextra/components";
-import { LinkGroup, LinkSection } from "@/components/site/LinkList";
 import Content from "./content.mdx";
 
 export const metadata: Metadata = {
@@ -11,8 +10,6 @@ export const metadata: Metadata = {
 };
 
 const components: MDXComponents = {
-  LinkSection,
-  LinkGroup,
   ul: (props) => <ul {...props} className="divide-y divide-(--line)" />,
   li: (props) => (
     <li

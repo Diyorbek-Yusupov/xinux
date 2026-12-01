@@ -1,5 +1,5 @@
 import { Anchor } from "nextra/components";
-import { HatchRow, PageTitle, Prose } from "@/components/site/Page";
+import { HatchRow, PageTitle, Prose } from "@/components/Page";
 import { ISSUES_URL } from "@/lib/constants";
 
 export default function NotFound() {
