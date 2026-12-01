@@ -10,6 +10,7 @@ import {
   SectionTitle,
 } from "@/components/site/Page";
 import { type HydraReleaseType, latestIso } from "@/lib/hydra";
+import { ISSUES_URL } from "@/lib/constants";
 
 export const dynamic = "force-dynamic";
 
@@ -18,8 +19,6 @@ export const metadata: Metadata = {
   description:
     "Ushbu sahifada siz Xinux tomonidan yaratilgan operatsion tizimni yuklab olsangiz bo'ladi",
 };
-
-const ISSUES_URL = "https://git.oss.uzinfocom.uz/xinux/website/issues";
 
 interface DownloadCardProps {
   type: HydraReleaseType;

@@ -16,6 +16,7 @@ next-env.d.ts
 *.tsbuildinfo
 .env*.local
 *.local
+public/_pagefind/
 
 # Editor directories and files
 .vscode/*
