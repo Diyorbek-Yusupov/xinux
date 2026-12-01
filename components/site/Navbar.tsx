@@ -18,21 +18,13 @@ function Navbar() {
       <div className="mx-auto flex h-full max-w-360 items-center gap-2 px-6">
         <Link
           href="/"
-          className="flex items-center gap-2.5 text-(--fg) mr-auto"
+          className="mr-auto flex items-center gap-2.5 text-(--fg)"
         >
           <Logo width={36} />
           <span className="text-lg font-semibold tracking-tight">Xinux</span>
         </Link>
 
-        <div className="hidden xl:block w-52">
-          <Search
-            placeholder="Qidiruv..."
-            loading="Yuklanmoqda"
-            emptyResult="Qidiruv natijalari topilmadi"
-          />
-        </div>
-
-        <nav className="ml-4 hidden items-center lg:flex">
+        <nav className="ml-4 hidden scrollbar-none items-center overflow-x-auto md:flex">
           {navItems.map((item) => {
             const active =
               pathname === item.route || pathname.startsWith(item.route + "/");
@@ -41,7 +33,7 @@ function Navbar() {
               <Link
                 key={item.route}
                 href={item.route}
-                className={`rounded-lg px-2.5 py-1.5 text-sm hover:text-(--fg) ${active ? "text-(--fg)" : "text-(--muted)"} `}
+                className={`rounded-lg px-2.5 py-1.5 text-sm whitespace-nowrap hover:text-(--fg) ${active ? "text-(--fg)" : "text-(--muted)"} `}
               >
                 {item.title}
               </Link>
@@ -49,10 +41,15 @@ function Navbar() {
           })}
         </nav>
 
-        <span className="mx-1.5 hidden h-5 w-px bg-(--line) lg:block" />
+        <Search
+          placeholder="Qidiruv..."
+          loading="Yuklanmoqda"
+          emptyResult="Qidiruv natijalari topilmadi"
+          className="hidden md:flex"
+        />
         <ThemeToggle />
         <button
-          className="inline-flex items-center justify-center w-10 h-10 text-(--muted) rounded-full lg:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-full text-(--muted) md:hidden"
           onClick={() => setMenu((open) => !open)}
         >
           {menuOpen ? <CloseIcon /> : <MenuIcon />}

@@ -10,7 +10,7 @@ function ThemeToggle() {
   return (
     <button
       onClick={() => setTheme(isDark ? "light" : "dark")}
-      className="inline-flex size-10 items-center justify-center rounded-full text-(--muted) hover:bg-(--chip) hover:text-(--fg)"
+      className="inline-flex shrink-0 size-10 items-center justify-center rounded-full text-(--muted) hover:bg-(--chip) hover:text-(--fg)"
     >
       {isDark ? <SunIcon /> : <MoonIcon />}
     </button>
