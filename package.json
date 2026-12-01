@@ -40,6 +40,7 @@
     "pagefind": "^1.6.0",
     "postcss": "^8.5.33",
     "prettier": "^3.10.1",
+    "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
   }

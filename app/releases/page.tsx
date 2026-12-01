@@ -20,7 +20,7 @@ function Banner({
   return (
     <div className="hatch flex h-full min-h-55 items-center justify-center rounded-lg shadow-[inset_0_0_0_1px_var(--line)]">
       <span
-        className={`font-medium leading-none tracking-tighter ${large ? "text-6xl sm:text-7xl" : "text-5xl"}`}
+        className={`leading-none font-medium tracking-tighter ${large ? "text-6xl sm:text-7xl" : "text-5xl"}`}
       >
         {codename}
       </span>
@@ -50,7 +50,7 @@ export default function ReleasesPage() {
           <span className="font-mono text-[12.5px] text-(--subtle)">
             Oxirgi reliz
           </span>
-          <h2 className="text-5xl font-medium leading-[1.05] tracking-[-0.035em]">
+          <h2 className="text-5xl leading-[1.05] font-medium tracking-[-0.035em]">
             Xinux {featured.version}
           </h2>
           <div className="flex items-center justify-between gap-4">
@@ -65,7 +65,7 @@ export default function ReleasesPage() {
           <Link
             key={r.version}
             href={r.href}
-            className="flex group flex-col gap-4 p-2 pb-6"
+            className="group flex flex-col gap-4 p-2 pb-6"
           >
             <Banner codename={r.codename} />
             <div className="flex justify-between gap-4 px-4 sm:px-8">

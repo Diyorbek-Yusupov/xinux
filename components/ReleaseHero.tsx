@@ -13,7 +13,7 @@ export default function ReleaseHero({
 }: ReleaseHeroProps) {
   return (
     <div className="mt-6">
-      <h1 className="text-5xl font-medium leading-[1.05] tracking-[-0.035em]">
+      <h1 className="text-5xl leading-[1.05] font-medium tracking-[-0.035em]">
         Xinux {version}
         {codename && <span className="text-brand-400"> ({codename})</span>}
       </h1>

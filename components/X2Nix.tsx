@@ -77,12 +77,12 @@ export default function X2Nix({ type }: { type: ConverterType }) {
           height="420px"
         />
       </div>
-      <div className="min-w-0 border-t border-(--line) md:border-l md:border-t-0">
+      <div className="min-w-0 border-t border-(--line) md:border-t-0 md:border-l">
         <div className="flex h-11 items-center border-b border-(--line) px-5 font-mono text-[12.5px] text-(--subtle)">
           Nix:
         </div>
         {error ? (
-          <pre className="h-105 overflow-auto px-5 py-4 font-mono text-sm dark:text-red-400 text-red-700">
+          <pre className="h-105 overflow-auto px-5 py-4 font-mono text-sm text-red-700 dark:text-red-400">
             {error}
           </pre>
         ) : (
