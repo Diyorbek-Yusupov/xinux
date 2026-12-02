@@ -17,7 +17,7 @@
   --fg: #030712;
   --muted: #4b5563;
   --subtle: #6b7280;
-  --line: rgba(3, 7, 18, 0.1);
+  --line: #e6e6e7;
   --hatch: rgba(3, 7, 18, 0.07);
   --chip: rgba(3, 7, 18, 0.05);
   --chip-hover: rgba(3, 7, 18, 0.09);
@@ -43,7 +43,7 @@
   --fg: #f3f4f6;
   --muted: #9ca3af;
   --subtle: #848c99;
-  --line: rgba(255, 255, 255, 0.1);
+  --line: #1c202a;
   --hatch: rgba(255, 255, 255, 0.07);
   --chip: rgba(255, 255, 255, 0.06);
   --chip-hover: rgba(255, 255, 255, 0.11);

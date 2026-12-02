@@ -40,7 +40,7 @@ export default function AppCard({
           onError={() => setIconError(true)}
         />
       ) : (
-        <span className="flex size-16 shrink-0 items-center justify-center rounded-2xl bg-(--chip) shadow-[inset_0_0_0_1px_var(--line)]">
+        <span className="flex size-16 shrink-0 items-center justify-center rounded-2xl border border-(--line) bg-(--chip)">
           <Logo width={40} />
         </span>
       )}

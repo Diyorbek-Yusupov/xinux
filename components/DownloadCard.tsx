@@ -27,7 +27,7 @@ async function DownloadCard({ type, label }: DownloadCardProps) {
 
   const content = (
     <>
-      <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-(--chip) shadow-[inset_0_0_0_1px_var(--line)]">
+      <span className="flex size-11 shrink-0 items-center justify-center rounded-full border border-(--line) bg-(--chip)">
         <DownloadIcon />
       </span>
       <span className="flex-1 text-lg font-medium">{title}</span>

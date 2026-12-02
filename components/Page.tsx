@@ -35,7 +35,9 @@ export function PageTitle({
     <>
       <Row innerClassName="h-12 sm:h-16" />
       <Row innerClassName="px-6 py-1.5 sm:px-10">
-        <h1 className={`leading-none font-medium text-balance ${className}`}>{children}</h1>
+        <h1 className={`leading-none font-medium text-balance ${className}`}>
+          {children}
+        </h1>
       </Row>
     </>
   );
@@ -60,7 +62,7 @@ export function Cells({
 }) {
   return (
     <Row
-      innerClassName={`grid grid-cols-1 gap-px bg-(--line) *:bg-(--bg) ${className}`}
+      innerClassName={`grid grid-cols-1 gap-px *:outline *:outline-(--line) ${className}`}
     >
       {children}
     </Row>
