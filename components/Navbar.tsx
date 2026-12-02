@@ -17,7 +17,7 @@ function Navbar() {
     <header className="sticky top-0 z-30 h-(--nextra-navbar-height) border-b border-(--line) bg-(--bg)/85 backdrop-blur-md backdrop-saturate-[1.8]">
       <div className="mx-auto flex h-full max-w-360 items-center gap-2 px-6">
         <Link
-          href="/public"
+          href="/"
           className="mr-auto flex items-center gap-2.5 text-(--fg)"
         >
           <Logo width={36} />

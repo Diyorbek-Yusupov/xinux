@@ -1,12 +1,6 @@
 import type { Metadata } from "next";
 import { ImageZoom, Anchor } from "nextra/components";
-import {
-  HatchRow,
-  LinkCards,
-  PageTitle,
-  Prose,
-  Row,
-} from "@/components/Page";
+import { HatchRow, LinkCards, PageTitle, Prose, Row } from "@/components/Page";
 import cover from "@/public/learn/images/cover-projects.jpg";
 
 export const metadata: Metadata = {

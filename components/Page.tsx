@@ -29,17 +29,13 @@ interface PageTitleProps {
 }
 export function PageTitle({
   children,
-  className = "text-5xl",
+  className = "text-4xl sm:text-5xl",
 }: PageTitleProps) {
   return (
     <>
       <Row innerClassName="h-12 sm:h-16" />
       <Row innerClassName="px-6 py-1.5 sm:px-10">
-        <h1
-          className={`leading-none font-medium tracking-tighter ${className}`}
-        >
-          {children}
-        </h1>
+        <h1 className={`leading-none font-medium text-balance ${className}`}>{children}</h1>
       </Row>
     </>
   );
