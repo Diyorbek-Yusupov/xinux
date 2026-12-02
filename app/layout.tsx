@@ -18,13 +18,43 @@ const plexMono = IBM_Plex_Mono({
   variable: "--font-plex-mono",
 });
 
+const OG_IMAGE_URL = "https://xinux.uz/og-image.jpg";
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://xinux.uz"),
   title: {
     template: "%s | Xinux",
     default: "Xinux",
   },
   description:
     "NixOS va Xinux haqida yozilgan yordamchi ma'lumot va qo'llanmalar.",
+  openGraph: {
+    images: [OG_IMAGE_URL],
+  },
+  icons: {
+    icon: [
+      {
+        type: "image/png",
+        sizes: "32x32",
+        url: "/favicon-32x32.png",
+      },
+      {
+        type: "image/png",
+        sizes: "16x16",
+        url: "/favicon-16x16.png",
+      },
+    ],
+    apple: {
+      type: "image/png",
+      sizes: "180x180",
+      url: "/apple-touch-icon.png",
+    },
+  },
+  manifest: "/site.webmanifest",
+  twitter: {
+    card: "summary_large_image",
+    images: [OG_IMAGE_URL],
+  },
 };
 
 export default async function RootLayout({
