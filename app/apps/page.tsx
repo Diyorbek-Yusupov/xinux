@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import { Cells, HatchRow, PageTitle } from "@/components/Page";
 import { apps } from "@/data/apps";
-import AppCard from "@/components/AppCard";
+import { AppCard } from "@/components/AppCard";
 
 export const metadata: Metadata = {
   title: "Ilovalar",
