@@ -1,6 +1,9 @@
+"use client";
+
+import { useEffect, useState } from "react";
 import { ArrowRightIcon } from "nextra/icons";
 import { DownloadIcon } from "@/components/icons";
-import { type HydraReleaseType, latestIso } from "@/lib/hydra";
+import { type HydraReleaseType, type Iso, latestIso } from "@/lib/hydra";
 import { ISSUES_URL } from "@/lib/constants";
 
 interface DownloadCardProps {
@@ -8,21 +11,52 @@ interface DownloadCardProps {
   label: string;
 }
 
-async function DownloadCard({ type, label }: DownloadCardProps) {
+interface State {
+  data: Iso | null;
+  error: boolean;
+  loading: boolean;
+}
+
+function DownloadCard({ type, label }: DownloadCardProps) {
+  const [state, setState] = useState<State>({
+    data: null,
+    error: false,
+    loading: true,
+  });
+
+  useEffect(() => {
+    (async () => {
+      try {
+        const data = await latestIso(type);
+        setState((prev) => ({ ...prev, data }));
+      } catch (e) {
+        setState((prev) => ({ ...prev, error: true }));
+        console.error(e);
+      } finally {
+        setState((prev) => ({ ...prev, loading: false }));
+      }
+    })();
+  }, [type]);
+
+  if (state.loading) {
+    return (
+      <div className="flex items-center gap-4 px-6 py-7 text-lg text-(--muted) sm:px-10">
+        Yuklanmoqda...
+      </div>
+    );
+  }
+
   let title: string;
   let href: string | undefined;
 
-  try {
-    const iso = await latestIso(type);
-    if (iso) {
-      title = `${iso.name} ${label}`;
-      href = iso.url;
-    } else {
-      title = `Hali ${label} chiqarilmaganga o'xshaydi`;
-    }
-  } catch {
+  if (state.error) {
     title = "Xatolik yuz berdi!";
     href = ISSUES_URL;
+  } else if (state.data) {
+    title = `${state.data.name} ${label}`;
+    href = state.data.url;
+  } else {
+    title = `Hali ${label} chiqarilmaganga o'xshaydi`;
   }
 
   const content = (

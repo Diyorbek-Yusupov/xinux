@@ -1,4 +1,3 @@
-import { Suspense } from "react";
 import type { Metadata } from "next";
 import {
   Cells,
@@ -9,8 +8,6 @@ import {
 } from "@/components/Page";
 import DownloadCard from "@/components/DownloadCard";
 
-export const dynamic = "force-dynamic";
-
 export const metadata: Metadata = {
   title: "Operatsion Tizimni Yuklash",
   description:
@@ -18,11 +15,6 @@ export const metadata: Metadata = {
 };
 
 function DownloadPage() {
-  const fallback = (
-    <div className="flex items-center gap-4 px-6 py-7 text-lg text-(--muted) sm:px-10">
-      Yuklanmoqda...
-    </div>
-  );
   return (
     <main className="w-full">
       <PageTitle>Xinux Operatsion Tizimi</PageTitle>
@@ -45,12 +37,8 @@ function DownloadPage() {
       <HatchRow />
       <SectionTitle>Yuklash</SectionTitle>
       <Cells className="md:grid-cols-2">
-        <Suspense fallback={fallback}>
-          <DownloadCard type="stable" label="stabil" />
-        </Suspense>
-        <Suspense fallback={fallback}>
-          <DownloadCard type="unstable" label="nostabil" />
-        </Suspense>
+        <DownloadCard type="stable" label="stabil" />
+        <DownloadCard type="unstable" label="nostabil" />
       </Cells>
       <HatchRow />
     </main>

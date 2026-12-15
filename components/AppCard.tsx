@@ -15,7 +15,6 @@ export default function AppCard({
 }: App) {
   const [iconError, setIconError] = useState(false);
   const imgRef = useRef<HTMLImageElement>(null);
-  const iconSrc = icon ? `/api/icon?url=${encodeURIComponent(icon)}` : null;
 
   useEffect(() => {
     const img = imgRef.current;
@@ -29,10 +28,10 @@ export default function AppCard({
       rel="noreferrer"
       className="group flex items-center gap-5 px-6 py-8 sm:px-10"
     >
-      {iconSrc && !iconError ? (
+      {icon && !iconError ? (
         <img
           ref={imgRef}
-          src={iconSrc}
+          src={icon}
           alt=""
           width={64}
           height={64}
