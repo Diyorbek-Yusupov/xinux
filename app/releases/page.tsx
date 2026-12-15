@@ -15,7 +15,6 @@ export default function ReleasesPage() {
       <PageTitle>Reliz eslatmalari</PageTitle>
       <HatchRow />
       <ReleaseCardGrid releases={releases} />
-      <HatchRow />
     </main>
   );
 }

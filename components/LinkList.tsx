@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Cells, HatchRow, PageTitle } from "@/components/Page";
+import { Cells, PageTitle } from "@/components/Page";
 
 interface Props {
   title: string;
@@ -20,7 +20,6 @@ export function LinkSection({ title, children }: Props) {
     <section>
       <PageTitle>{title}</PageTitle>
       {children}
-      <HatchRow />
     </section>
   );
 }

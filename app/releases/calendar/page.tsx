@@ -29,7 +29,6 @@ export default function CalendarPage() {
       <Row>
         <ReleaseTable releaseSchedules={schedules} />
       </Row>
-      <HatchRow />
     </main>
   );
 }

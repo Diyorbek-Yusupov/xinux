@@ -4,6 +4,7 @@ import { IBM_Plex_Mono, Inter } from "next/font/google";
 import { getPageMap } from "nextra/page-map";
 import { Layout } from "nextra-theme-docs";
 import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 import "nextra-theme-docs/style.css";
 import "./global.css";
 
@@ -73,7 +74,7 @@ export default async function RootLayout({
         <Layout
           pageMap={pageMap}
           navbar={<Navbar />}
-          footer={null}
+          footer={<Footer />}
           sidebar={{ defaultMenuCollapseLevel: 1, toggleButton: true }}
           toc={{ title: "Ushbu sahifada", backToTop: "Yuqoriga qaytish" }}
           feedback={{ content: null }}

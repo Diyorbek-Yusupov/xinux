@@ -1,5 +1,5 @@
 import { Anchor } from "nextra/components";
-import { HatchRow, PageTitle, Prose } from "@/components/Page";
+import { PageTitle, Prose } from "@/components/Page";
 import { ISSUES_URL } from "@/lib/constants";
 
 export default function NotFound() {
@@ -11,7 +11,6 @@ export default function NotFound() {
           <Anchor href={ISSUES_URL}>Bizga bu haqida xabar bering</Anchor>
         </p>
       </Prose>
-      <HatchRow />
     </main>
   );
 }

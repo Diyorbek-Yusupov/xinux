@@ -74,7 +74,6 @@ export default function HomePage() {
           { title: "Hissa qo'shish", href: "/l10n" },
         ]}
       />
-      <HatchRow />
     </main>
   );
 }

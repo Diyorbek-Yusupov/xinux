@@ -25,7 +25,6 @@ export default function UtilsPage() {
       <LinkCards
         items={utils.map((u) => ({ title: u.card, href: `/utils/${u.slug}` }))}
       />
-      <HatchRow />
     </main>
   );
 }

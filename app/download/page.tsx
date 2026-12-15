@@ -40,7 +40,6 @@ function DownloadPage() {
         <DownloadCard type="stable" label="stabil" />
         <DownloadCard type="unstable" label="nostabil" />
       </Cells>
-      <HatchRow />
     </main>
   );
 }
