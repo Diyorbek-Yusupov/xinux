@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { LinkIcon } from "nextra/icons";
 import { apps } from "@/data/apps";
-import { Row } from "@/components/Page";
+import { HatchRow, Row } from "@/components/Page";
 import { AppIcon } from "@/components/AppCard";
 import { VerifiedIcon } from "@/components/icons";
+import ImageSlider from "@/components/ImageSlider";
 
 type Params = Promise<{ slug: string }>;
 
@@ -53,6 +54,10 @@ export default async function AppPage({ params }: { params: Params }) {
           <LinkIcon className="size-4.5" />
           Manba kodi
         </a>
+      </Row>
+      <HatchRow />
+      <Row innerClassName="p-2">
+        <ImageSlider images={app.screenshots} />
       </Row>
     </main>
   );

@@ -5,6 +5,7 @@ export interface App {
   icon?: string;
   verified?: boolean;
   slug: string;
+  screenshots?: string[];
 }
 
 export const apps: App[] = [
@@ -15,6 +16,10 @@ export const apps: App[] = [
     icon: "/assets/xeonitte.svg",
     verified: true,
     slug: "xeonitte",
+    screenshots: [
+      "/assets/xeonitte-img-1.png",
+      "/assets/eimzo-manager-img-1.png",
+    ],
   },
   {
     name: "Software Center",
@@ -23,6 +28,7 @@ export const apps: App[] = [
     icon: "/assets/software-center.svg",
     verified: true,
     slug: "software-center",
+    screenshots: ["/assets/software-center-img-1.png"],
   },
   {
     name: "Module Manager",
@@ -39,5 +45,6 @@ export const apps: App[] = [
     icon: "/assets/eimzo-manager.svg",
     verified: true,
     slug: "e-imzo-manager",
+    screenshots: ["/assets/eimzo-manager-img-1.png"],
   },
 ];
