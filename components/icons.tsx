@@ -53,3 +53,10 @@ export const DownloadIcon = (p: IconProps) => (
     <path d="M12 15V3" />
   </svg>
 );
+
+export const UserIcon = (p: IconProps) => (
+  <svg width={22} height={22} {...base} {...p}>
+    <circle cx="12" cy="8" r="4" />
+    <path d="M20 21a8 8 0 0 0-16 0" />
+  </svg>
+);

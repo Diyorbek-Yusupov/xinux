@@ -6,6 +6,12 @@ export interface App {
   verified?: boolean;
   slug: string;
   screenshots?: string[];
+  contributors?: Contributor[];
+}
+
+interface Contributor {
+  login: string;
+  name?: string;
 }
 
 export const apps: App[] = [
@@ -16,9 +22,20 @@ export const apps: App[] = [
     icon: "/assets/xeonitte.svg",
     verified: true,
     slug: "xeonitte",
-    screenshots: [
-      "/assets/xeonitte-img-1.png",
-      "/assets/eimzo-manager-img-1.png",
+    screenshots: ["/assets/xeonitte-img-1.png"],
+    contributors: [
+      { login: "bahrom04" },
+      { login: "rafanochi" },
+      { login: "orzklv", name: "Orzklv" },
+      { login: "let_rec" },
+      { login: "ezozbek36" },
+      { login: "lambdajon" },
+      { login: "aeshakhzod", name: "Shakhzod Kudratov" },
+      { login: "dyrbk", name: "Diyorbek" },
+      { login: "bemeritus" },
+      { login: "msft", name: "Kamol Khakimov" },
+      { login: "zeta" },
+      { login: "xfeusw", name: "Kamron Khamrakulov" },
     ],
   },
   {
@@ -29,6 +46,16 @@ export const apps: App[] = [
     verified: true,
     slug: "software-center",
     screenshots: ["/assets/software-center-img-1.png"],
+    contributors: [
+      { login: "bahrom04" },
+      { login: "dyrbk", name: "Diyorbek" },
+      { login: "orzklv", name: "Orzklv" },
+      { login: "let_rec" },
+      { login: "zeta" },
+      { login: "ezozbek36" },
+      { login: "bemeritus" },
+      { login: "sonderua" },
+    ],
   },
   {
     name: "Module Manager",
@@ -37,6 +64,15 @@ export const apps: App[] = [
     icon: "/assets/module-manager.svg",
     verified: true,
     slug: "module-manager",
+    contributors: [
+      { login: "bahrom04" },
+      { login: "orzklv", name: "Orzklv" },
+      { login: "bemeritus" },
+      { login: "ezozbek36" },
+      { login: "dyrbk", name: "Diyorbek" },
+      { login: "let_rec" },
+      { login: "zeta" },
+    ],
   },
   {
     name: "E-IMZO Manager",
@@ -46,5 +82,15 @@ export const apps: App[] = [
     verified: true,
     slug: "e-imzo-manager",
     screenshots: ["/assets/eimzo-manager-img-1.png"],
+    contributors: [
+      { login: "bahrom04" },
+      { login: "bemeritus" },
+      { login: "orzklv", name: "Orzklv" },
+      { login: "dyrbk", name: "Diyorbek" },
+      { login: "zeta" },
+      { login: "monarch-it" },
+      { login: "rafanochi" },
+      { login: "aeshakhzod", name: "Shakhzod Kudratov" },
+    ],
   },
 ];
