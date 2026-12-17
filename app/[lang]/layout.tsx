@@ -3,10 +3,11 @@ import type { ReactNode } from "react";
 import { IBM_Plex_Mono, Inter } from "next/font/google";
 import { getPageMap } from "nextra/page-map";
 import { Layout } from "nextra-theme-docs";
+import type { PageMapItem } from "nextra";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import "nextra-theme-docs/style.css";
-import "./global.css";
+import "../global.css";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -58,15 +59,32 @@ export const metadata: Metadata = {
   },
 };
 
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return [{ lang: "uz" }];
+}
+
+function localizePageMap(pageMap: PageMapItem[], lang: string) {
+  const actualPageMap = pageMap.find((i) => "name" in i && i.name === "[lang]");
+  if (!actualPageMap) return pageMap;
+}
+
 export default async function RootLayout({
   children,
+  params,
 }: {
   children: ReactNode;
+  params: Promise<{ lang: string }>;
 }) {
+  const { lang } = await params;
   const pageMap = await getPageMap();
+  const localizedPageMap = localizePageMap(pageMap, lang);
+  console.log("pageMap", lang, pageMap);
+  // const pageMap = localizePageMap(await getPageMap(`/${lang}`), lang);
   return (
     <html
-      lang="uz"
+      lang={lang}
       className={`${inter.variable} ${plexMono.variable}`}
       suppressHydrationWarning
     >

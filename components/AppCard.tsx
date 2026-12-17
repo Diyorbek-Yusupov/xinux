@@ -36,7 +36,7 @@ export function AppIcon({ icon }: { icon?: string }) {
 export function AppCard({ name, description, icon, slug, verified }: App) {
   return (
     <Link
-      href={`/apps/${slug}`}
+      href={`/app/%5Blang%5D/apps/${slug}`}
       className="group flex items-center gap-5 px-6 py-8 sm:px-10"
     >
       <AppIcon icon={icon} />
