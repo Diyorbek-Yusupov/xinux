@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Anchor } from "nextra/components";
 import X2Nix from "@/components/X2Nix";
 import { PageTitle, Prose, Row } from "@/components/Page";
 import { utils } from "@/data/utils";
+import LocaleAnchor from "@/components/LocaleAnchor";
 
 type Params = Promise<{ slug: string }>;
 
@@ -36,10 +36,13 @@ export default async function UtilPage({ params }: { params: Params }) {
       </Row>
       <Prose>
         <p>
-          Ushbu dastur <Anchor href="https://t.me/bahr0m04">Bahrom</Anchor>,{" "}
-          <Anchor href="https://t.me/boboshersnotes">Bobosher</Anchor> va{" "}
-          <Anchor href="https://t.me/shakhzodme">Shaxzod</Anchor> lar yordamida
-          tuzilgan.
+          Ushbu dastur{" "}
+          <LocaleAnchor href="https://t.me/bahr0m04">Bahrom</LocaleAnchor>,{" "}
+          <LocaleAnchor href="https://t.me/boboshersnotes">
+            Bobosher
+          </LocaleAnchor>{" "}
+          va <LocaleAnchor href="https://t.me/shakhzodme">Shaxzod</LocaleAnchor>{" "}
+          lar yordamida tuzilgan.
         </p>
       </Prose>
     </main>

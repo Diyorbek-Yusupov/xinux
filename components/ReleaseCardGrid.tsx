@@ -1,7 +1,7 @@
 import type { Release } from "@/data/releases";
 import { Cells } from "@/components/Page";
-import Link from "next/link";
 import { ArrowRightIcon } from "nextra/icons";
+import LocaleAnchor from "./LocaleAnchor";
 
 function ReleaseCardGrid({ releases }: { releases: Release[] }) {
   const [featured, ...rest] = [...releases].sort(
@@ -11,7 +11,10 @@ function ReleaseCardGrid({ releases }: { releases: Release[] }) {
 
   return (
     <Cells className="md:grid-cols-2">
-      <Link href={featured.href} className="group p-2 md:col-span-2 md:flex">
+      <LocaleAnchor
+        href={featured.href}
+        className="group p-2 md:col-span-2 md:flex"
+      >
         <div className="basis-1/2 md:pr-2">
           <div className="hatch flex min-h-55 w-full items-center justify-center rounded-lg border border-(--line)">
             <span className="text-6xl leading-none font-medium tracking-tighter sm:text-7xl">
@@ -32,10 +35,10 @@ function ReleaseCardGrid({ releases }: { releases: Release[] }) {
             <ArrowRightIcon className="mt-2 size-4.5 text-(--subtle) transition-transform group-hover:translate-x-1 group-hover:text-(--fg)" />
           </div>
         </div>
-      </Link>
+      </LocaleAnchor>
 
       {rest.map((r) => (
-        <Link
+        <LocaleAnchor
           key={r.version}
           href={r.href}
           className="group flex flex-col gap-4 p-2 pb-6"
@@ -56,7 +59,7 @@ function ReleaseCardGrid({ releases }: { releases: Release[] }) {
               <ArrowRightIcon className="size-4.5 text-(--subtle) transition-transform group-hover:translate-x-1 group-hover:text-(--fg)" />
             </div>
           </div>
-        </Link>
+        </LocaleAnchor>
       ))}
     </Cells>
   );

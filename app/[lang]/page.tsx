@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
-import { ImageZoom, Anchor } from "nextra/components";
+import { ImageZoom } from "nextra/components";
 import { HatchRow, LinkCards, PageTitle, Prose, Row } from "@/components/Page";
 import cover from "@/public/learn/images/cover-projects.jpg";
+import LocaleAnchor from "@/components/LocaleAnchor";
 
 export const metadata: Metadata = {
   title: "Linux rivojlantirish hamjamiyati",
@@ -39,32 +40,36 @@ export default function HomePage() {
           jihatlarini qamrab olishga qaratilgan va davomiy ravishda to’ldirilib
           boriladi. Agar qo’llanmada biron xatolik yoki noaniqlik topsangiz,
           bizning{" "}
-          <Anchor href="https://t.me/xinux">hamjamiyatimiz chatida</Anchor> bu
-          xatolik haqida xabar berishingiz mumkin.
+          <LocaleAnchor href="https://t.me/xinux">
+            hamjamiyatimiz chatida
+          </LocaleAnchor>{" "}
+          bu xatolik haqida xabar berishingiz mumkin.
         </p>
         <p>
           Qo'llanma kitob asosan{" "}
-          <Anchor href="https://github.com/ryan4yin">ryan4yin</Anchor> tomonidan
-          yozilgan bo'lib,{" "}
+          <LocaleAnchor href="https://github.com/ryan4yin">
+            ryan4yin
+          </LocaleAnchor>{" "}
+          tomonidan yozilgan bo'lib,{" "}
           <strong>
-            <Anchor href="https://t.me/uzbekl10n">
+            <LocaleAnchor href="https://t.me/uzbekl10n">
               O'zbek Mahalliylashtirish guruhi
-            </Anchor>
+            </LocaleAnchor>
           </strong>{" "}
           tomonidan texnik tarjima qilingan, ko'pincha amaliy bilimlar uning
           tajribalaridan kelib chiqib yozilgan. Ha, tushunib turganlaringizday,
           bu rasmiy manba emas, tarqoq. Rasmiy manbani ingliz tilida{" "}
-          <Anchor href="https://nixos-and-flakes.thiscute.world/preface">
+          <LocaleAnchor href="https://nixos-and-flakes.thiscute.world/preface">
             shu yerdan
-          </Anchor>{" "}
+          </LocaleAnchor>{" "}
           topishingiz mumkin.
         </p>
         <p>
           Agar Linux rivojiga hissa qo'shish va hamda Linux dasturlari
           interfeysiga o'zbek tili qo'shish niyatida bo'lsangiz, iltimos pastda
           keltirilgan havolalardan{" "}
-          <Anchor href="/l10n">"Hissa qo'shish"</Anchor> ni bosish orqali
-          tarjimonlikka o'ting.
+          <LocaleAnchor href="/l10n">"Hissa qo'shish"</LocaleAnchor> ni bosish
+          orqali tarjimonlikka o'ting.
         </p>
       </Prose>
       <LinkCards

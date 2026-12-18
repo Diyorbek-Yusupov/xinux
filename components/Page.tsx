@@ -1,6 +1,6 @@
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { ArrowRightIcon } from "nextra/icons";
+import LocaleAnchor from "./LocaleAnchor";
 
 interface RowProps {
   children?: ReactNode;
@@ -84,14 +84,14 @@ export function LinkCards({
   return (
     <Cells className={className}>
       {items.map((item) => (
-        <Link
+        <LocaleAnchor
           key={item.href}
           href={item.href}
           className="group flex items-center justify-between gap-4 px-6 py-7 sm:px-10"
         >
           <span className="text-lg font-medium">{item.title}</span>
           <ArrowRightIcon className="size-4.5 shrink-0 text-(--subtle) transition-transform group-hover:translate-x-1 group-hover:text-(--fg)" />
-        </Link>
+        </LocaleAnchor>
       ))}
     </Cells>
   );

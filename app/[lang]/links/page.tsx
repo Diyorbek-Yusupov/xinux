@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import type { MDXComponents } from "mdx/types";
-import { Anchor } from "nextra/components";
 import Content from "./content.mdx";
+import LocaleAnchor from "@/components/LocaleAnchor";
 
 export const metadata: Metadata = {
   title: "Foydali havolalar",
@@ -18,7 +18,10 @@ const components: MDXComponents = {
     />
   ),
   a: (props) => (
-    <Anchor {...props} className="font-medium text-(--fg) hover:underline" />
+    <LocaleAnchor
+      {...props}
+      className="font-medium text-(--fg) hover:underline"
+    />
   ),
 };
 

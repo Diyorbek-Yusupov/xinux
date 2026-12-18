@@ -1,7 +1,7 @@
 import { Cells, HatchRow, Row } from "@/components/Page";
 import Logo from "@/components/Logo";
-import Link from "next/link";
 import { ISSUES_URL } from "@/lib/constants";
+import LocaleAnchor from "./LocaleAnchor";
 
 type LinkItem = {
   label: string;
@@ -73,13 +73,13 @@ function Footer() {
       <HatchRow />
       <Cells className="sm:grid-cols-2 md:grid-cols-3">
         <div className="px-6 py-8 sm:col-span-2 sm:px-10 md:col-span-1">
-          <Link
+          <LocaleAnchor
             href="/"
             className="mr-auto flex items-center gap-2.5 text-(--fg)"
           >
             <Logo width={36} />
             <span className="text-lg font-semibold tracking-tight">Xinux</span>
-          </Link>
+          </LocaleAnchor>
           <p className="mt-3.75 text-[15px] leading-[1.7] text-(--muted)">
             O'zbek Linux hamjamiyati, NixOS va Xinux haqida qo'llanmalar,
             ilovalar va relizlar.
@@ -103,12 +103,12 @@ function Footer() {
                       {link.label}
                     </a>
                   ) : (
-                    <Link
+                    <LocaleAnchor
                       className="text-[15px] leading-[1.7] text-(--muted)"
                       href={link.href}
                     >
                       {link.label}
-                    </Link>
+                    </LocaleAnchor>
                   )}
                 </li>
               ))}

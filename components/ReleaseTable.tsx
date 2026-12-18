@@ -1,5 +1,5 @@
-import { Anchor } from "nextra/components";
 import type { ReleaseType, ReleaseSchedule } from "@/data/releases";
+import LocaleAnchor from "@/components/LocaleAnchor";
 
 const typeLabel: Record<ReleaseType, string> = {
   stable: "Stabil",
@@ -51,12 +51,12 @@ export default function ReleaseTable({
               <td className={`${td} text-(--muted)`}>{rs.date}</td>
               <td className={`${td} font-mono text-[13.5px] sm:pr-10`}>
                 {rs.maintainer ? (
-                  <Anchor
+                  <LocaleAnchor
                     href={`https://github.com/${rs.maintainer}`}
                     className="text-(--accent) hover:underline"
                   >
                     @{rs.maintainer}
-                  </Anchor>
+                  </LocaleAnchor>
                 ) : (
                   "—"
                 )}

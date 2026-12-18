@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ArrowRightIcon, LinkIcon } from "nextra/icons";
-import { Anchor } from "nextra/components";
 import { apps } from "@/data/apps";
 import { Cells, HatchRow, Row, SectionTitle } from "@/components/Page";
 import { AppIcon } from "@/components/AppCard";
 import { UserIcon, VerifiedIcon } from "@/components/icons";
 import ImageSlider from "@/components/ImageSlider";
 import { GIT_URL } from "@/lib/constants";
+import LocaleAnchor from "@/components/LocaleAnchor";
 
 type Params = Promise<{ slug: string }>;
 
@@ -89,7 +89,7 @@ export default async function AppPage({ params }: { params: Params }) {
       <SectionTitle>Hissa qo'shing</SectionTitle>
       <Cells className="sm:grid-cols-2 lg:grid-cols-4">
         {actions.map((action) => (
-          <Anchor
+          <LocaleAnchor
             key={action.title}
             href={action.href}
             className="group flex flex-col gap-3 px-6 py-7 sm:px-10"
@@ -101,7 +101,7 @@ export default async function AppPage({ params }: { params: Params }) {
             <span className="text-[14.5px] leading-normal text-(--muted)">
               {action.description}
             </span>
-          </Anchor>
+          </LocaleAnchor>
         ))}
       </Cells>
 
@@ -111,7 +111,7 @@ export default async function AppPage({ params }: { params: Params }) {
           <SectionTitle>Hissa qo'shganlar</SectionTitle>
           <Cells className="sm:grid-cols-2 lg:grid-cols-4">
             {app.contributors.map((c) => (
-              <Anchor
+              <LocaleAnchor
                 key={c.login}
                 href={`${GIT_URL}/${c.login}`}
                 className="group flex items-center gap-4 px-6 py-6 sm:px-10"
@@ -128,7 +128,7 @@ export default async function AppPage({ params }: { params: Params }) {
                   </span>
                 </span>
                 <ArrowRightIcon className="size-4.5 text-(--subtle) transition-transform group-hover:translate-x-1" />
-              </Anchor>
+              </LocaleAnchor>
             ))}
           </Cells>
         </>

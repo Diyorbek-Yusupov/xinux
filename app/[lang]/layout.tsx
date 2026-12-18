@@ -3,9 +3,9 @@ import type { ReactNode } from "react";
 import { IBM_Plex_Mono, Inter } from "next/font/google";
 import { getPageMap } from "nextra/page-map";
 import { Layout } from "nextra-theme-docs";
-import type { PageMapItem } from "nextra";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { localizePageMap } from "@/lib/localize-page-map";
 import "nextra-theme-docs/style.css";
 import "../global.css";
 
@@ -62,12 +62,7 @@ export const metadata: Metadata = {
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return [{ lang: "uz" }];
-}
-
-function localizePageMap(pageMap: PageMapItem[], lang: string) {
-  const actualPageMap = pageMap.find((i) => "name" in i && i.name === "[lang]");
-  if (!actualPageMap) return pageMap;
+  return [{ lang: "uz" }, { lang: "ru" }, { lang: "en" }];
 }
 
 export default async function RootLayout({
@@ -80,8 +75,6 @@ export default async function RootLayout({
   const { lang } = await params;
   const pageMap = await getPageMap();
   const localizedPageMap = localizePageMap(pageMap, lang);
-  console.log("pageMap", lang, pageMap);
-  // const pageMap = localizePageMap(await getPageMap(`/${lang}`), lang);
   return (
     <html
       lang={lang}
@@ -90,7 +83,7 @@ export default async function RootLayout({
     >
       <body>
         <Layout
-          pageMap={pageMap}
+          pageMap={localizedPageMap}
           navbar={<Navbar />}
           footer={<Footer />}
           sidebar={{ defaultMenuCollapseLevel: 1, toggleButton: true }}

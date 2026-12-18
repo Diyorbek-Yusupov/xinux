@@ -1,11 +1,11 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { ArrowRightIcon } from "nextra/icons";
 import type { App } from "@/data/apps";
 import Logo from "@/components/Logo";
 import { VerifiedIcon } from "@/components/icons";
+import LocaleAnchor from "@/components/LocaleAnchor";
 
 export function AppIcon({ icon }: { icon?: string }) {
   const [iconError, setIconError] = useState(false);
@@ -35,8 +35,8 @@ export function AppIcon({ icon }: { icon?: string }) {
 
 export function AppCard({ name, description, icon, slug, verified }: App) {
   return (
-    <Link
-      href={`/app/%5Blang%5D/apps/${slug}`}
+    <LocaleAnchor
+      href={`/apps/${slug}`}
       className="group flex items-center gap-5 px-6 py-8 sm:px-10"
     >
       <AppIcon icon={icon} />
@@ -49,6 +49,6 @@ export function AppCard({ name, description, icon, slug, verified }: App) {
       </span>
 
       <ArrowRightIcon className="size-4.5 shrink-0 text-(--subtle) transition-transform group-hover:translate-x-1 group-hover:text-(--fg)" />
-    </Link>
+    </LocaleAnchor>
   );
 }
