@@ -128,15 +128,11 @@ body {
   }
 
   .prose-text a {
-    color: var(--accent);
-    font-weight: 500;
+    color: var(--accent) !important;
+    font-weight: 500 !important;
   }
   .prose-text a:hover {
     text-decoration: underline;
-  }
-  .prose-text strong {
-    color: var(--fg);
-    font-weight: 600;
   }
 }
 

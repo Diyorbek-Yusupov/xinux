@@ -7,6 +7,7 @@ const withNextra = nextra({
 
 const nextConfig: NextConfig = {
   output: "export",
+  i18n: { locales: ["uz", "ru", "en"], defaultLocale: "uz" },
   images: { unoptimized: true },
   turbopack: {
     resolveAlias: {

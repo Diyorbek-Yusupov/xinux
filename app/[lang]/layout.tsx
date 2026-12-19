@@ -73,7 +73,7 @@ export default async function RootLayout({
   params: Promise<{ lang: string }>;
 }) {
   const { lang } = await params;
-  const pageMap = await getPageMap();
+  const pageMap = await getPageMap(`/${lang}`);
   const localizedPageMap = localizePageMap(pageMap, lang);
   return (
     <html
@@ -92,6 +92,11 @@ export default async function RootLayout({
           editLink={false}
           copyPageButton={false}
           themeSwitch={{ dark: "Qora", light: "Oq", system: "Tizim" }}
+          i18n={[
+            { locale: "uz", name: "O'zbek" },
+            { locale: "en", name: "English" },
+            { locale: "ru", name: "Русский" },
+          ]}
         >
           {children}
         </Layout>

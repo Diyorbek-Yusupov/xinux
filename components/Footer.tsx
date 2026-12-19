@@ -1,6 +1,7 @@
 import { Cells, HatchRow, Row } from "@/components/Page";
 import Logo from "@/components/Logo";
 import { ISSUES_URL } from "@/lib/constants";
+import { LocaleSwitch } from "nextra-theme-docs";
 import LocaleAnchor from "./LocaleAnchor";
 
 type LinkItem = {
@@ -84,6 +85,7 @@ function Footer() {
             O'zbek Linux hamjamiyati, NixOS va Xinux haqida qo'llanmalar,
             ilovalar va relizlar.
           </p>
+          <LocaleSwitch className="mt-6" />
         </div>
         {footerLinks.map((group) => (
           <div key={group.title} className="px-6 py-8 sm:px-10">
