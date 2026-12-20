@@ -26,13 +26,14 @@ function Navbar() {
 
         <nav className="ml-4 hidden scrollbar-none items-center overflow-x-auto md:flex">
           {navItems.map((item) => {
+            const href = item.route ?? ("href" in item && item.href);
             const active =
-              pathname === item.route || pathname.startsWith(item.route + "/");
+              pathname === href || pathname.startsWith(href + "/");
 
             return (
               <LocaleAnchor
-                key={item.route}
-                href={item.route}
+                key={href}
+                href={href}
                 className={`rounded-lg px-2.5 py-1.5 text-sm whitespace-nowrap hover:text-(--fg) ${active ? "text-(--fg)" : "text-(--muted)"} `}
               >
                 {item.title}

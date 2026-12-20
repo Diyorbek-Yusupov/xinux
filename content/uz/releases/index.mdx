@@ -1,0 +1,18 @@
+---
+title: Relizlar
+description: Xinux operatsion tizimining barcha relizlari va o'zgarishlar jurnali
+fullWidth: true
+---
+
+import {
+  HatchRow,
+  PageTitle,
+} from "@/components/Page";
+import ReleaseCardGrid from "@/components/ReleaseCardGrid";
+import { releases } from "@/data/releases";
+
+<main className="w-full">
+      <PageTitle>Reliz eslatmalari</PageTitle>
+      <HatchRow />
+      <ReleaseCardGrid releases={releases} />
+</main>

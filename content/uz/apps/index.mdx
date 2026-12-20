@@ -1,16 +1,14 @@
-import { Metadata } from "next";
+---
+title: Ilovalar
+description: Xinux operatsion tizimida o'rnatilgan ilovalar
+fullWidth: true
+---
+
 import { Cells, HatchRow, PageTitle } from "@/components/Page";
 import { apps } from "@/data/apps";
 import { AppCard } from "@/components/AppCard";
 
-export const metadata: Metadata = {
-  title: "Ilovalar",
-  description: "Xinux operatsion tizimida o'rnatilgan ilovalar",
-};
-
-export default function AppsPage() {
-  return (
-    <main className="w-full">
+<main className="w-full">
       <PageTitle>Ilovalar</PageTitle>
       <HatchRow />
       <Cells className="md:grid-cols-2">
@@ -18,6 +16,4 @@ export default function AppsPage() {
           <AppCard key={app.name} {...app} />
         ))}
       </Cells>
-    </main>
-  );
-}
+</main>

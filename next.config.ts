@@ -3,6 +3,7 @@ import nextra from "nextra";
 
 const withNextra = nextra({
   defaultShowCopyCode: true,
+  unstable_shouldAddLocaleToLinks: true,
 });
 
 const nextConfig: NextConfig = {

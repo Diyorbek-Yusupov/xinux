@@ -1,0 +1,30 @@
+---
+title: Reliz jadvali
+description: Xinux operatsion tizimining reliz jadvali va muhim sanalar
+fullWidth: true
+---
+
+import ReleaseTable from "@/components/ReleaseTable";
+import {
+  HatchRow,
+  PageTitle,
+  Prose,
+  Row,
+  SectionTitle,
+} from "@/components/Page";
+import { schedules } from "@/data/releases";
+
+<main className="w-full">
+  <PageTitle>Reliz jadvali</PageTitle>
+  <Prose>
+    <p>
+      Xinux operatsion tizimi NixOS reliz siklini kuzatib boradi. Har 6 oyda
+      yangi stabil versiya chiqariladi — may va noyabr oylarida.
+    </p>
+  </Prose>
+  <HatchRow />
+  <SectionTitle>Reliz sanalari</SectionTitle>
+  <Row>
+    <ReleaseTable releaseSchedules={schedules} />
+  </Row>
+</main>

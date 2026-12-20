@@ -5,7 +5,6 @@ import { getPageMap } from "nextra/page-map";
 import { Layout } from "nextra-theme-docs";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { localizePageMap } from "@/lib/localize-page-map";
 import "nextra-theme-docs/style.css";
 import "../global.css";
 
@@ -74,7 +73,6 @@ export default async function RootLayout({
 }) {
   const { lang } = await params;
   const pageMap = await getPageMap(`/${lang}`);
-  const localizedPageMap = localizePageMap(pageMap, lang);
   return (
     <html
       lang={lang}
@@ -83,7 +81,7 @@ export default async function RootLayout({
     >
       <body>
         <Layout
-          pageMap={localizedPageMap}
+          pageMap={pageMap}
           navbar={<Navbar />}
           footer={<Footer />}
           sidebar={{ defaultMenuCollapseLevel: 1, toggleButton: true }}
