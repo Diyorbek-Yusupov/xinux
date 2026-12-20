@@ -128,15 +128,11 @@ body {
   }
 
   .prose-text a {
-    color: var(--accent);
-    font-weight: 500;
+    color: var(--accent) !important;
+    font-weight: 500 !important;
   }
   .prose-text a:hover {
     text-decoration: underline;
-  }
-  .prose-text strong {
-    color: var(--fg);
-    font-weight: 600;
   }
 }
 
@@ -144,4 +140,28 @@ body {
   background: var(--chip);
   box-shadow: none;
   outline: 3px solid var(--accent);
+}
+
+/* Lists on the links page, instead of Nextra's default list style */
+.link-list ul {
+  list-style: none !important;
+  margin: 0 !important;
+}
+.link-list li {
+  margin: 0 !important;
+  padding-block: calc(var(--spacing) * 3.5);
+  font-size: 15.5px;
+  line-height: 1.625;
+  color: var(--muted);
+}
+.link-list li:not(:last-child) {
+  border-bottom: 1px solid var(--line);
+}
+.link-list a {
+  color: var(--fg) !important;
+  font-weight: 500;
+  text-decoration-line: none !important;
+}
+.link-list a:hover {
+  text-decoration-line: underline !important;
 }

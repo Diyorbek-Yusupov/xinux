@@ -1,0 +1,27 @@
+{
+  "navbar": {
+    "searchPlaceholder": "Поиск...",
+    "searchLoading": "Загрузка",
+    "searchEmpty": "Ничего не найдено",
+    "searchError": "Не удалось загрузить поисковый индекс"
+  },
+  "footer": {
+    "description": "Узбекское Linux-сообщество: руководства по NixOS и Xinux, приложения и релизы.",
+    "copyright": "Сообщество Xinux",
+    "pages": {
+      "title": "Страницы",
+      "learn": "Руководство",
+      "links": "Полезные ссылки",
+      "apps": "Приложения",
+      "releases": "Релизы",
+      "download": "Скачать"
+    },
+    "community": {
+      "title": "Сообщество",
+      "chat": "Чат в Telegram",
+      "l10n": "Группа локализации",
+      "source": "Исходный код",
+      "issues": "Сообщить об ошибке"
+    }
+  }
+}
