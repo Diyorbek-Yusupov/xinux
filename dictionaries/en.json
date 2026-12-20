@@ -1,0 +1,27 @@
+{
+  "navbar": {
+    "searchPlaceholder": "Search...",
+    "searchLoading": "Loading",
+    "searchEmpty": "No results found",
+    "searchError": "Failed to load the search index"
+  },
+  "footer": {
+    "description": "The Uzbek Linux community: guides to NixOS and Xinux, apps and releases.",
+    "copyright": "Xinux community",
+    "pages": {
+      "title": "Pages",
+      "learn": "Guide",
+      "links": "Useful links",
+      "apps": "Apps",
+      "releases": "Releases",
+      "download": "Download"
+    },
+    "community": {
+      "title": "Community",
+      "chat": "Telegram chat",
+      "l10n": "Localization group",
+      "source": "Source code",
+      "issues": "Report an issue"
+    }
+  }
+}

@@ -5,6 +5,7 @@ import { getPageMap } from "nextra/page-map";
 import { Layout } from "nextra-theme-docs";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { getDictionary } from "@/lib/i18n";
 import "nextra-theme-docs/style.css";
 import "../global.css";
 
@@ -73,6 +74,7 @@ export default async function RootLayout({
 }) {
   const { lang } = await params;
   const pageMap = await getPageMap(`/${lang}`);
+  const t = getDictionary(lang);
   return (
     <html
       lang={lang}
@@ -82,8 +84,8 @@ export default async function RootLayout({
       <body>
         <Layout
           pageMap={pageMap}
-          navbar={<Navbar />}
-          footer={<Footer />}
+          navbar={<Navbar t={t.navbar} />}
+          footer={<Footer t={t.footer} />}
           sidebar={{ defaultMenuCollapseLevel: 1, toggleButton: true }}
           toc={{ title: "Ushbu sahifada", backToTop: "Yuqoriga qaytish" }}
           feedback={{ content: null }}

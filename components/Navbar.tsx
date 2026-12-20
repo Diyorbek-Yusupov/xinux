@@ -6,9 +6,10 @@ import { setMenu, useMenu, useConfig } from "nextra-theme-docs";
 import Logo from "@/components/Logo";
 import ThemeToggle from "@/components/ThemeToggle";
 import { CloseIcon, MenuIcon } from "@/components/icons";
+import type { Dictionary } from "@/lib/i18n";
 import LocaleAnchor from "./LocaleAnchor";
 
-function Navbar() {
+function Navbar({ t }: { t: Dictionary["navbar"] }) {
   const pathname = usePathname();
   const menuOpen = useMenu();
   const { normalizePagesResult } = useConfig();
@@ -43,9 +44,10 @@ function Navbar() {
         </nav>
 
         <Search
-          placeholder="Qidiruv..."
-          loading="Yuklanmoqda"
-          emptyResult="Qidiruv natijalari topilmadi"
+          placeholder={t.searchPlaceholder}
+          loading={t.searchLoading}
+          emptyResult={t.searchEmpty}
+          errorText={t.searchError}
           className="hidden md:flex"
         />
         <ThemeToggle />

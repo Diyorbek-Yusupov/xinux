@@ -1,0 +1,27 @@
+{
+  "navbar": {
+    "searchPlaceholder": "Qidiruv...",
+    "searchLoading": "Yuklanmoqda",
+    "searchEmpty": "Qidiruv natijalari topilmadi",
+    "searchError": "Qidiruv indeksini yuklab bo'lmadi"
+  },
+  "footer": {
+    "description": "O'zbek Linux hamjamiyati, NixOS va Xinux haqida qo'llanmalar, ilovalar va relizlar.",
+    "copyright": "Xinux hamjamiyati",
+    "pages": {
+      "title": "Sahifalar",
+      "learn": "Qo'llanma",
+      "links": "Foydali havolalar",
+      "apps": "Ilovalar",
+      "releases": "Relizlar",
+      "download": "Yuklash"
+    },
+    "community": {
+      "title": "Hamjamiyat",
+      "chat": "Telegram chat",
+      "l10n": "Mahalliylashtirish guruhi",
+      "source": "Manba kodi",
+      "issues": "Xatolik haqida xabar berish"
+    }
+  }
+}
